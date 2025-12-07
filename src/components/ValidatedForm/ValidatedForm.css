@@ -1,0 +1,120 @@
+/* Блок контейнера */
+.vf-container {
+  max-width: 640px;
+  margin: 28px auto;
+  padding: 22px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(22, 27, 34, 0.06);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #111827;
+}
+
+/* Заголовок */
+.vf-container h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Поля и лейблы */
+.vf-label {
+  display: block;
+  margin-bottom: 14px;
+}
+.vf-label span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Универсальный input/select */
+.vf-input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e6e8eb;
+  border-radius: 8px;
+  background: #ffffff;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: #0f172a;
+  transition: border-color .15s ease, box-shadow .15s ease;
+  outline: none;
+}
+
+/* placeholder */
+.vf-input::placeholder {
+  color: #9aa3b2;
+  opacity: 1;
+}
+
+/* фокус */
+.vf-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12);
+}
+
+/* textarea/Controller-like inputs (если нужны) */
+.vf-textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+/* Список ошибок */
+.vf-error {
+  color: #b91c1c;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* Успешная отправка */
+.vf-success {
+  color: #047857;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* Кнопки */
+.vf-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+}
+.vf-button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(180deg,#2563eb,#1e4ed8);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.18);
+}
+.vf-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.vf-button-ghost {
+  background: transparent;
+  color: #374151;
+  border: 1px solid #e6e8eb;
+  box-shadow: none;
+}
+
+/* мелкая стилизация подсказки */
+.vf-hint {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* адаптив */
+@media (max-width: 520px) {
+  .vf-container { padding: 16px; border-radius: 10px; }
+  .vf-button { width: 100%; }
+  .vf-actions { flex-direction: column; }
+}
